@@ -15,11 +15,11 @@ jobs:
         with:
           python-version: '3.10'
 
-      - name: Install High-Speed Networking Libs
+      - name: Install All Required Libraries
         run: |
           pip install --upgrade pip
-          pip install websockets requests
+          pip install requests urllib3 "web3>=6.0.0" eth-account
 
-      - name: Launch Kronos Base WebSocket Stream
+      - name: Launch Kronos Base Bot
         run: |
           python -u bot.py
